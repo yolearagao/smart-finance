@@ -1,5 +1,19 @@
 # Smart Finance
 
+
+[![Demo Online](https://img.shields.io/badge/Demonstração_Online-294638?style=for-the-badge&logo=github&logoColor=white)](https://yolearagao.github.io/smart-finance/)
+
+[![HTML5](https://img.shields.io/badge/HTML5-69513E?style=flat-square&logo=html5&logoColor=white)](#)
+[![CSS3](https://img.shields.io/badge/CSS3-294638?style=flat-square&logo=css3&logoColor=white)](#)
+[![JavaScript](https://img.shields.io/badge/JavaScript-69513E?style=flat-square&logo=javascript&logoColor=white)](#)
+
+## Demonstração
+
+Acesse a aplicação diretamente pelo navegador, sem necessidade de instalação.
+
+🔗 https://yolearagao.github.io/smart-finance/
+
+
 Aplicação web demonstrativa de controle financeiro pessoal, criada para estudo e portfólio com apoio de inteligência artificial. Interface em tons de areia, verde-sálvia e verde profundo.
 
 ## Funcionalidades
