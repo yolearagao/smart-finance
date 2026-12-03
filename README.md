@@ -1,25 +1,29 @@
-# Python Lab — Analisador de frequência escolar
+# Smart Finance
 
-Projeto demonstrativo de automação e análise de registros escolares com Python, desenvolvido com apoio de IA para estudo e portfólio. Os dados são fictícios; não há vínculo com sistemas institucionais.
+Aplicação web demonstrativa de controle financeiro pessoal, criada para estudo e portfólio com apoio de inteligência artificial. Interface em tons de areia, verde-sálvia e verde profundo.
 
 ## Funcionalidades
-- Leitura de CSV e validação de registros.
-- Cálculo de frequência: (aulas - faltas) / aulas × 100.
-- Classificação por limite configurável (75% por padrão; critério demonstrativo).
-- Exportação de relatório CSV e resumo no terminal.
+- Cadastro e exclusão de receitas e despesas.
+- Indicadores de saldo, receitas e despesas, com filtro mensal.
+- Distribuição de despesas por categoria.
+- Exportação CSV do período selecionado.
+- Persistência no LocalStorage e restauração de dados fictícios.
+- Layout responsivo, sem bibliotecas externas.
 
-## Execução
-Requer Python 3.10+; não necessita de bibliotecas externas.
+## Executar
+Abra `index.html` em um navegador moderno ou sirva a pasta com `python3 -m http.server 8000` e acesse `http://localhost:8000`.
 
-```bash
-python3 analisador.py data/exemplo.csv --saida relatorio.csv --limite 75
-python3 -m unittest discover -s tests -v
-```
+## Publicação
+No GitHub Pages, selecione Deploy from a branch, branch `main`, pasta `/ (root)`.
 
-Formato de entrada: `aluno,aulas,faltas`. Cada linha representa um estudante em um período. A média exibida é a média aritmética das frequências individuais. A classificação utiliza o valor antes do arredondamento.
+## Limitações
+Protótipo local, sem autenticação, servidor, sincronização ou integração bancária. Não use dados financeiros confidenciais. Limpar os dados do navegador pode apagar registros. Não constitui aconselhamento financeiro.
 
-## Exemplo
-Os três registros fictícios têm frequência de 95%, 75% e 62,5%; um fica abaixo do limite padrão.
+## Validação manual sugerida
+1. Verifique o saldo inicial: R$ 2.980,00 (receitas R$ 5.100,00; despesas R$ 2.120,00).
+2. Adicione uma despesa de R$ 100,00 no mês atual: saldo esperado R$ 2.880,00.
+3. Recarregue a página e confira a persistência.
+4. Exclua a despesa, filtre outro mês, exporte CSV e teste em tela estreita.
 
-## Escopo
-Ferramenta local de linha de comando, sem autenticação, banco de dados ou integração institucional. Não utilizar dados pessoais reais no repositório público.
+## Autoria
+Projeto de portfólio de Yole Aragão, desenvolvido com apoio de IA. Revisão e evolução pela autora são etapas recomendadas antes de apresentar o código como evidência de proficiência.
